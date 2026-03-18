@@ -1,0 +1,17 @@
+{
+    "name": "Framework.Adaptation",
+    "rootNamespace": "",
+    "references": [
+        "GUID:cf002ce380e94b543b6f5df122045b57",
+        "GUID:bf5d445a0162ae24c8e1e74ec5ccb251"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
